@@ -1,0 +1,113 @@
+2026-03-01 17:26:00 [INFO ] com.college.config.DBConnection - Oracle JDBC driver loaded successfully.
+2026-03-01 17:26:00 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 17:26:00 [ERROR] com.college.dao.UserDAO - findByUsername failed: ORA-00904: "IS_ACTIVE": invalid identifier
+
+java.sql.SQLSyntaxErrorException: ORA-00904: "IS_ACTIVE": invalid identifier
+
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:509)
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:461)
+	at oracle.jdbc.driver.T4C8Oall.processError(T4C8Oall.java:1104)
+	at oracle.jdbc.driver.T4CTTIfun.receive(T4CTTIfun.java:550)
+	at oracle.jdbc.driver.T4CTTIfun.doRPC(T4CTTIfun.java:268)
+	at oracle.jdbc.driver.T4C8Oall.doOALL(T4C8Oall.java:655)
+	at oracle.jdbc.driver.T4CPreparedStatement.doOall8(T4CPreparedStatement.java:270)
+	at oracle.jdbc.driver.T4CPreparedStatement.doOall8(T4CPreparedStatement.java:91)
+	at oracle.jdbc.driver.T4CPreparedStatement.executeForDescribe(T4CPreparedStatement.java:807)
+	at oracle.jdbc.driver.OracleStatement.executeMaybeDescribe(OracleStatement.java:983)
+	at oracle.jdbc.driver.OracleStatement.doExecuteWithTimeout(OracleStatement.java:1168)
+	at oracle.jdbc.driver.OraclePreparedStatement.executeInternal(OraclePreparedStatement.java:3666)
+	at oracle.jdbc.driver.T4CPreparedStatement.executeInternal(T4CPreparedStatement.java:1426)
+	at oracle.jdbc.driver.OraclePreparedStatement.executeQuery(OraclePreparedStatement.java:3713)
+	at oracle.jdbc.driver.OraclePreparedStatementWrapper.executeQuery(OraclePreparedStatementWrapper.java:1167)
+	at com.college.dao.UserDAO.findByUsername(UserDAO.java:27)
+	at com.college.service.AuthService.login(AuthService.java:43)
+	at com.college.ui.LoginFrame$2.doInBackground(LoginFrame.java:173)
+	at com.college.ui.LoginFrame$2.doInBackground(LoginFrame.java:170)
+	at java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:303)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:340)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+Caused by: oracle.jdbc.OracleDatabaseException: ORA-00904: "IS_ACTIVE": invalid identifier
+
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:513)
+	... 24 common frames omitted
+2026-03-01 19:45:37 [INFO ] com.college.config.DBConnection - Oracle JDBC driver loaded successfully.
+2026-03-01 19:45:37 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [INFO ] com.college.dao.UserDAO - User 'std1' inserted with role STUDENT.
+2026-03-01 19:45:38 [INFO ] com.college.service.StudentService - Student Student 1 (ID=2) added with login 'std1'.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [INFO ] com.college.dao.UserDAO - User 'std2' inserted with role STUDENT.
+2026-03-01 19:45:38 [INFO ] com.college.service.StudentService - Student Student 2 (ID=3) added with login 'std2'.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [INFO ] com.college.dao.UserDAO - User 'std3' inserted with role STUDENT.
+2026-03-01 19:45:38 [INFO ] com.college.service.StudentService - Student Student 3 (ID=4) added with login 'std3'.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [INFO ] com.college.dao.UserDAO - User 'std4' inserted with role STUDENT.
+2026-03-01 19:45:38 [INFO ] com.college.service.StudentService - Student Student 4 (ID=5) added with login 'std4'.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [INFO ] com.college.dao.UserDAO - User 'std5' inserted with role STUDENT.
+2026-03-01 19:45:38 [INFO ] com.college.service.StudentService - Student Student 5 (ID=6) added with login 'std5'.
+2026-03-01 19:45:38 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:38 [INFO ] com.college.dao.UserDAO - User 'std6' inserted with role STUDENT.
+2026-03-01 19:45:38 [INFO ] com.college.service.StudentService - Student Student 6 (ID=7) added with login 'std6'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'std7' inserted with role STUDENT.
+2026-03-01 19:45:39 [INFO ] com.college.service.StudentService - Student Student 7 (ID=8) added with login 'std7'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'std8' inserted with role STUDENT.
+2026-03-01 19:45:39 [INFO ] com.college.service.StudentService - Student Student 8 (ID=9) added with login 'std8'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'std9' inserted with role STUDENT.
+2026-03-01 19:45:39 [INFO ] com.college.service.StudentService - Student Student 9 (ID=10) added with login 'std9'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'std10' inserted with role STUDENT.
+2026-03-01 19:45:39 [INFO ] com.college.service.StudentService - Student Student 10 (ID=11) added with login 'std10'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'staff1' inserted with role STAFF.
+2026-03-01 19:45:39 [INFO ] com.college.service.StaffService - Staff Professor 1 (ID=1) added with login 'staff1'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'staff2' inserted with role STAFF.
+2026-03-01 19:45:39 [INFO ] com.college.service.StaffService - Staff Professor 2 (ID=2) added with login 'staff2'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'staff3' inserted with role STAFF.
+2026-03-01 19:45:39 [INFO ] com.college.service.StaffService - Staff Professor 3 (ID=3) added with login 'staff3'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'staff4' inserted with role STAFF.
+2026-03-01 19:45:39 [INFO ] com.college.service.StaffService - Staff Professor 4 (ID=4) added with login 'staff4'.
+2026-03-01 19:45:39 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:45:39 [INFO ] com.college.dao.UserDAO - User 'staff5' inserted with role STAFF.
+2026-03-01 19:45:39 [INFO ] com.college.service.StaffService - Staff Professor 5 (ID=5) added with login 'staff5'.
+2026-03-01 19:48:00 [INFO ] com.college.config.DBConnection - Oracle JDBC driver loaded successfully.
+2026-03-01 19:48:01 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:01 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:01 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:01 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [INFO ] com.college.dao.UserDAO - User 'teststd10' inserted with role STUDENT.
+2026-03-01 19:48:02 [INFO ] com.college.service.StudentService - Student Test Student 10 (ID=12) added with login 'teststd10'.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [INFO ] c.college.service.AttendanceService - Attendance marked: student=12, date=2026-03-01, status=A.
+2026-03-01 19:48:02 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:02 [INFO ] c.college.service.AttendanceService - Attendance marked: student=12, date=2026-02-28, status=P.
+2026-03-01 19:48:03 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:03 [INFO ] c.college.service.AttendanceService - Attendance marked: student=12, date=2026-02-27, status=P.
+2026-03-01 19:48:03 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:03 [INFO ] c.college.service.AttendanceService - Attendance marked: student=12, date=2026-02-26, status=P.
+2026-03-01 19:48:03 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:03 [INFO ] c.college.service.AttendanceService - Attendance marked: student=12, date=2026-02-25, status=A.
+2026-03-01 19:48:03 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:03 [INFO ] com.college.service.MarksService - Marks saved: student=12, subject=Java, total=62, grade=C.
+2026-03-01 19:48:03 [DEBUG] com.college.config.DBConnection - New DB connection opened.
+2026-03-01 19:48:03 [INFO ] com.college.service.MarksService - Marks saved: student=12, subject=Operating Systems, total=66, grade=C.
+2026-03-01 19:48:03 [DEBUG] com.college.config.DBConnection - New DB connection opened.
